@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="47865513-6bd0-44ae-ac11-197184d63a83" name="Changes" comment=".idea fuera">
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Coche.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Coche.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Concesionario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Concesionario.java" afterDir="false" />
+    <list default="true" id="47865513-6bd0-44ae-ac11-197184d63a83" name="Changes" comment="Arreglos Coche y Concesionario">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/main/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/main/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/service/GestorConcesionario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/service/GestorConcesionario.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/utils/JAXBuilt.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/JAXBuilt.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,12 +28,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "elmejorgamer1205"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;elmejorgamer1205&quot;
   }
-}]]></component>
+}</component>
   <component name="GitToolBoxStore">
     <option name="recentBranches">
       <RecentBranches>
@@ -55,95 +59,95 @@
       </RecentBranches>
     </option>
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/elmejorgamer1205/Recuperaci-nConcesionarioJAXByJSON.git",
-    "accountId": "bb067ebe-2eea-4cf8-a25d-598cb77f5f09"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/elmejorgamer1205/Recuperaci-nConcesionarioJAXByJSON.git&quot;,
+    &quot;accountId&quot;: &quot;bb067ebe-2eea-4cf8-a25d-598cb77f5f09&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.4545603732257338E-179" />
-      <entry key="S2" value="5.104244516614409E-45" />
-      <entry key="S5" value="4.286414909634329E-18" />
-      <entry key="S10" value="4.1196417678980855E-9" />
-      <entry key="S30" value="0.004034801910598916" />
-      <entry key="S60" value="0.1270215695928264" />
-      <entry key="M2" value="0.712775536592785" />
-      <entry key="M5" value="2.0063804007457073" />
-      <entry key="M10" value="2.832930987847182" />
-      <entry key="M15" value="3.1781704474910737" />
-      <entry key="M30" value="3.565484207127456" />
-      <entry key="H1" value="3.776497803791995" />
-      <entry key="H2" value="3.8866426265199046" />
-      <entry key="H4" value="3.942913951204646" />
-      <entry key="D1" value="3.9904285819583003" />
-      <entry key="W1" value="3.998631250224894" />
+      <entry key="MS100" value="1.000009003949859" />
+      <entry key="MS500" value="1.1450582599725176" />
+      <entry key="S2" value="2.324974231459657" />
+      <entry key="S5" value="4.771434908220458" />
+      <entry key="S10" value="8.910942108762228" />
+      <entry key="S30" value="21.224847887182456" />
+      <entry key="S60" value="31.709977802398047" />
+      <entry key="M2" value="45.88143213007228" />
+      <entry key="M5" value="67.52440433894809" />
+      <entry key="M10" value="82.89541921476395" />
+      <entry key="M15" value="91.57279805647867" />
+      <entry key="M30" value="105.04043174850145" />
+      <entry key="H1" value="115.12001576667947" />
+      <entry key="H2" value="121.47871912483497" />
+      <entry key="H4" value="125.07790980159902" />
+      <entry key="D1" value="128.32236691754483" />
+      <entry key="W1" value="128.90258761176892" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000226520320226" />
-      <entry key="MS500" value="1.117766409238101" />
-      <entry key="S2" value="1.5858080810416733" />
-      <entry key="S5" value="1.8074249091929828" />
-      <entry key="S10" value="1.8985682551665082" />
-      <entry key="S30" value="1.964977137159217" />
-      <entry key="S60" value="1.9823324982709354" />
-      <entry key="M2" value="1.9911268830331137" />
-      <entry key="M5" value="1.9964412603787496" />
-      <entry key="M10" value="1.99821904428775" />
-      <entry key="M15" value="1.998812343490005" />
-      <entry key="M30" value="1.9994059953242251" />
-      <entry key="H1" value="1.999702953543814" />
-      <entry key="H2" value="1.9998514657406938" />
-      <entry key="H4" value="1.9999257301123388" />
-      <entry key="D1" value="1.9999876213023158" />
-      <entry key="W1" value="1.999998231605235" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="7.400715356994345E-137" />
+      <entry key="S5" value="6.899105839437075E-55" />
+      <entry key="S10" value="1.7552373692331225E-27" />
+      <entry key="S30" value="4.270281318821874E-9" />
+      <entry key="S60" value="2.090302095611162E-4" />
+      <entry key="M2" value="0.054775719097679296" />
+      <entry key="M5" value="1.962988826919483" />
+      <entry key="M10" value="7.63813995169454" />
+      <entry key="M15" value="12.633719374966587" />
+      <entry key="M30" value="21.698776106474664" />
+      <entry key="H1" value="28.913309968894527" />
+      <entry key="H2" value="33.52729247465539" />
+      <entry key="H4" value="36.14587060242135" />
+      <entry key="D1" value="38.506978577778916" />
+      <entry key="W1" value="38.92913050551473" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.015093145145544001" />
-      <entry key="MS500" value="0.4845340156485616" />
-      <entry key="S2" value="1.2889844292405224" />
-      <entry key="S5" value="1.6639758659136468" />
-      <entry key="S10" value="1.821732872708969" />
-      <entry key="S30" value="1.9421470413634885" />
-      <entry key="S60" value="2.095657654337364" />
-      <entry key="M2" value="2.6967697847199577" />
-      <entry key="M5" value="3.999742082336458" />
-      <entry key="M10" value="4.829539104940567" />
-      <entry key="M15" value="5.175889094880879" />
-      <entry key="M30" value="5.564332292934646" />
-      <entry key="H1" value="5.775918791775986" />
-      <entry key="H2" value="5.886352323973416" />
-      <entry key="H4" value="5.942768596555379" />
-      <entry key="D1" value="5.990404327570047" />
-      <entry key="W1" value="5.9986277846067235" />
+      <entry key="MS100" value="0.9726636446545583" />
+      <entry key="MS500" value="1.1385266485104097" />
+      <entry key="S2" value="2.3212539292774528" />
+      <entry key="S5" value="4.7681123408389725" />
+      <entry key="S10" value="8.907698254459975" />
+      <entry key="S30" value="21.222164798537214" />
+      <entry key="S60" value="31.70815098573232" />
+      <entry key="M2" value="45.93435706490398" />
+      <entry key="M5" value="69.48061963119146" />
+      <entry key="M10" value="90.52112133355524" />
+      <entry key="M15" value="104.19291803410809" />
+      <entry key="M30" value="126.7276272653243" />
+      <entry key="H1" value="144.02564792271076" />
+      <entry key="H2" value="155.0015720779113" />
+      <entry key="H4" value="161.22139066606852" />
+      <entry key="D1" value="166.8289217055055" />
+      <entry key="W1" value="167.83165692515777" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NN3iWbxUvej3qUfnFRaDuuE7n9" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "F:/Instituto/2o_DAM/Acceso a datos/Proyectos/RecuperacionConcesionarioJAXByJSON/src/main/resources",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/Instituto/2o_DAM/Acceso a datos/Proyectos/RecuperacionConcesionarioJAXByJSON/src/main/resources&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="F:\Instituto\2o_DAM\Acceso a datos\Proyectos\RecuperacionConcesionarioJAXByJSON\src\main\resources" />
@@ -177,7 +181,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797074806051</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Arreglos Coche y Concesionario">
+      <option name="closed" value="true" />
+      <created>1797075505986</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797075505986</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -185,6 +197,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value=".idea fuera" />
-    <option name="LAST_COMMIT_MESSAGE" value=".idea fuera" />
+    <MESSAGE value="Arreglos Coche y Concesionario" />
+    <option name="LAST_COMMIT_MESSAGE" value="Arreglos Coche y Concesionario" />
   </component>
 </project>
