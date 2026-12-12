@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="47865513-6bd0-44ae-ac11-197184d63a83" name="Changes" comment=".idea fuera">
+      <change beforePath="$PROJECT_DIR$/src/main/java/model/Coche.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Coche.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/model/Concesionario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Concesionario.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Exception" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "elmejorgamer1205"
+  }
+}]]></component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1797074771" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="master" />
+                    <option name="lastUsedInstant" value="1797074770" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/elmejorgamer1205/Recuperaci-nConcesionarioJAXByJSON.git",
+    "accountId": "bb067ebe-2eea-4cf8-a25d-598cb77f5f09"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.4545603732257338E-179" />
+      <entry key="S2" value="5.104244516614409E-45" />
+      <entry key="S5" value="4.286414909634329E-18" />
+      <entry key="S10" value="4.1196417678980855E-9" />
+      <entry key="S30" value="0.004034801910598916" />
+      <entry key="S60" value="0.1270215695928264" />
+      <entry key="M2" value="0.712775536592785" />
+      <entry key="M5" value="2.0063804007457073" />
+      <entry key="M10" value="2.832930987847182" />
+      <entry key="M15" value="3.1781704474910737" />
+      <entry key="M30" value="3.565484207127456" />
+      <entry key="H1" value="3.776497803791995" />
+      <entry key="H2" value="3.8866426265199046" />
+      <entry key="H4" value="3.942913951204646" />
+      <entry key="D1" value="3.9904285819583003" />
+      <entry key="W1" value="3.998631250224894" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000226520320226" />
+      <entry key="MS500" value="1.117766409238101" />
+      <entry key="S2" value="1.5858080810416733" />
+      <entry key="S5" value="1.8074249091929828" />
+      <entry key="S10" value="1.8985682551665082" />
+      <entry key="S30" value="1.964977137159217" />
+      <entry key="S60" value="1.9823324982709354" />
+      <entry key="M2" value="1.9911268830331137" />
+      <entry key="M5" value="1.9964412603787496" />
+      <entry key="M10" value="1.99821904428775" />
+      <entry key="M15" value="1.998812343490005" />
+      <entry key="M30" value="1.9994059953242251" />
+      <entry key="H1" value="1.999702953543814" />
+      <entry key="H2" value="1.9998514657406938" />
+      <entry key="H4" value="1.9999257301123388" />
+      <entry key="D1" value="1.9999876213023158" />
+      <entry key="W1" value="1.999998231605235" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.015093145145544001" />
+      <entry key="MS500" value="0.4845340156485616" />
+      <entry key="S2" value="1.2889844292405224" />
+      <entry key="S5" value="1.6639758659136468" />
+      <entry key="S10" value="1.821732872708969" />
+      <entry key="S30" value="1.9421470413634885" />
+      <entry key="S60" value="2.095657654337364" />
+      <entry key="M2" value="2.6967697847199577" />
+      <entry key="M5" value="3.999742082336458" />
+      <entry key="M10" value="4.829539104940567" />
+      <entry key="M15" value="5.175889094880879" />
+      <entry key="M30" value="5.564332292934646" />
+      <entry key="H1" value="5.775918791775986" />
+      <entry key="H2" value="5.886352323973416" />
+      <entry key="H4" value="5.942768596555379" />
+      <entry key="D1" value="5.990404327570047" />
+      <entry key="W1" value="5.9986277846067235" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NN3iWbxUvej3qUfnFRaDuuE7n9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "F:/Instituto/2o_DAM/Acceso a datos/Proyectos/RecuperacionConcesionarioJAXByJSON/src/main/resources",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\Instituto\2o_DAM\Acceso a datos\Proyectos\RecuperacionConcesionarioJAXByJSON\src\main\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="exceptions" />
+      <recent name="model" />
+      <recent name="utils" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="47865513-6bd0-44ae-ac11-197184d63a83" name="Changes" comment="" />
+      <created>1797073825253</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797073825253</updated>
+    </task>
+    <task id="LOCAL-00001" summary=".idea fuera">
+      <option name="closed" value="true" />
+      <created>1797074806051</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797074806051</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value=".idea fuera" />
+    <option name="LAST_COMMIT_MESSAGE" value=".idea fuera" />
+  </component>
+</project>

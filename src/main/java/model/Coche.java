@@ -1,8 +1,7 @@
 package model;
 
-import exceptions.CocheException;
 import jakarta.xml.bind.annotation.*;
-
+import java.util.ArrayList;
 import java.util.List;
 
 @XmlAccessorType(XmlAccessType.FIELD)
@@ -11,13 +10,11 @@ public class Coche {
     private String matricula;
     @XmlAttribute
     private int id;
-    @XmlTransient
-    private static int idTotal = 1;
     private String marca;
     private String modelo;
     @XmlElementWrapper(name = "equipamiento")
     @XmlElement(name = "extra")
-    private List<Equipamiento> extras;
+    private List<Equipamiento> extras = new ArrayList<>();
 
     public Coche(String matricula, int id, String marca, String modelo, List<Equipamiento> extras) {
         this.matricula = matricula;
@@ -44,14 +41,6 @@ public class Coche {
 
     public void setId(int id) {
         this.id = id;
-    }
-
-    public static int getIdTotal() {
-        return idTotal;
-    }
-
-    public static void setIdTotal(int idTotal) {
-        Coche.idTotal = idTotal;
     }
 
     public String getMarca() {

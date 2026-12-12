@@ -8,8 +8,6 @@ import java.util.List;
 @XmlAccessorType(XmlAccessType.FIELD)
 public class Concesionario {
 
-    String nombre;
-
     @XmlElementWrapper(name = "listado-coches")
     @XmlElement(name = "coche")
     private List<Coche> listaCoches;
@@ -18,13 +16,6 @@ public class Concesionario {
         this.listaCoches = new ArrayList<>();
     }
 
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
 
     public List<Coche> getListaCoches(){
         return listaCoches;
@@ -37,8 +28,7 @@ public class Concesionario {
     @Override
     public String toString() {
         return "Concesionario{" +
-                "nombre='" + nombre + '\'' +
-                ", listaCoches=" + listaCoches +
+                "listaCoches=" + listaCoches +
                 '}';
     }
 }
